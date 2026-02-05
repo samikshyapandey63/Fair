@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Saga</title>
+  <meta name="description" content="Defend the Galaxy - Answer to Survive - Become Legend" />
+  <link rel="stylesheet" href="landing/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Star field background -->
+  <div id="starfield" class="starfield"></div>
+
+  <!-- Floating elements -->
+  <div class="floating-elements">
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+  </div>
+
+  <!-- Main content -->
+  <main class="main-content">
+    <!-- Logo / Title -->
+    <div class="title-section animate-slide-up">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+            <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+          </svg>
+        </div>
+      </div>
+      <h1 class="title">
+        <span class="text-gradient-neon">C</span>
+        <br />
+        <span class="title-white">COSMOS</span>
+      </h1>
+      <p class="tagline">DEFEND THE GALAXY • ANSWER TO SURVIVE • BECOME LEGEND</p>
+    </div>
+
+    <!-- Character and Story Section -->
+    <div class="story-section">
+      <div id="character" class="character hidden">
+        <div class="character-glow"></div>
+        <div class="character-image-container">
+          <img src="landing/space-pilot.png" alt="Captain Nova" class="character-image" />
+          <div class="speech-indicator">!</div>
+        </div>
+        <div class="character-name">CAPTAIN NOVA</div>
+      </div>
+
+      <div id="typewriter-container" class="typewriter-container hidden">
+        <p id="typewriter-text" class="typewriter-text"></p>
+        <span class="cursor"></span>
+      </div>
+    </div>
+
+    <!-- Get Started Button -->
+    <div id="button-container" class="button-container hidden">
+      <button id="start-btn" class="start-button">
+        <div class="button-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+        </div>
+        <span>GET STARTED</span>
+        <svg class="sparkle-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+        </svg>
+        <div class="button-shine"></div>
+      </button>
+
+      <button id="skip-btn" class="skip-button hidden">Skip intro →</button>
+    </div>
+
+    <!-- Feature badges -->
+    <div class="features-container animate-fade-in">
+      <div class="feature-badge">10 LEVELS</div>
+      <div class="feature-badge">BOSS BATTLES</div>
+      <div class="feature-badge">QUIZ MODE</div>
+      <div class="feature-badge">LEADERBOARD</div>
+    </div>
+  </main>
+
+  <!-- Bottom gradient -->
+  <div class="bottom-gradient"></div>
+
+  <!-- Game container (hidden initially) -->
+  <div id="game-container" class="game-container hidden">
+    <button id="close-game-btn" class="close-game-button">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18"/>
+        <path d="m6 6 12 12"/>
+      </svg>
+    </button>
+    <iframe id="game-iframe" src="" class="game-iframe" title="Space Saga Game"></iframe>
+  </div>
+
+  <script src="landing/main.js"></script>
+</body>
+</html>
